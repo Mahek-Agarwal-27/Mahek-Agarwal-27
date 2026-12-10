@@ -1,144 +1,82 @@
-\<!-- ═══════════════ MAHEK AGARWAL | PROFILE README ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=edf6ef&height=180&section=header&text=MAHEK%20AGARWAL&fontSize=42&fontColor=17633d&fontAlignY=45&desc=Building%20ideas%20into%20intelligent%20experiences.&descSize=14&descAlignY=68&descColor=527b60" width="100%" />
+</p>
 
-\<div align="center">
+# Computer Science Engineering · AI · Software Development · UI/UX
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=edf6ef&height=180&section=header&text=MAHEK%20AGARWAL&fontSize=43&fontColor=17633d&fontAlignY=43&desc=Building%20ideas%20into%20intelligent%20experiences.&descSize=14&descAlignY=68&descColor=527b60](https://capsule-render.vercel.app/api?type=rect\&color=edf6ef\&height=180\&section=header\&text=MAHEK%20AGARWAL\&fontSize=43\&fontColor=17633d\&fontAlignY=43\&desc=Building%20ideas%20into%20intelligent%20experiences.\&descSize=14\&descAlignY=68\&descColor=527b60)" width="100%" />
+Exploring technology, building practical solutions, and creating meaningful digital experiences.
 
-### Computer Science Engineering · AI · Software Development · UI/UX
-
-*Curious mind. Thoughtful builder. Always evolving.*
-
-[GitHub](https://github.com/Mahek-Agarwal-27) · [Explore My Work](#-selected-projects) · [Connect](#-lets-connect)
-
-\</div>
+[GitHub](https://github.com/Mahek-Agarwal-27) · [Explore My Work](#02--selected-projects) · [Connect](#06--lets-connect)
 
 ---
 
 ## 01 / ABOUT ME
 
-I'm Mahek, a final-year Computer Science Engineering student who enjoys building technology-driven solutions and exploring creative ideas.
-
-- 🎓 B.Tech Computer Science Engineering — 2027
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Building practical software and AI-powered applications.
-- 🎨 Interested in UI/UX and thoughtful digital experiences.
-- 🌱 Currently strengthening my problem-solving and development skills.
+- 🎓 Final-year B.Tech Computer Science Engineering student (2027).
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
+- 💻 Building practical software applications and AI-powered projects.
+- 🎨 Interested in UI/UX design and intuitive user experiences.
+- 🌱 Always learning, experimenting, and improving.
 
 ---
 
 ## 02 / SELECTED PROJECTS
 
-\<table> \<tr> \<td width="50%" valign="top">
-
-### 🌪️ IDMAP
-
-**Cyclone Intelligence Platform**
-
-Satellite-based cyclone intelligence for Odisha using machine learning, geospatial insights and a RAG-powered assistant.
-
-`Python` `FastAPI` `React` `XGBoost` `RAG`
-
-\</td> \<td width="50%" valign="top">
-
-### 🏦 RiskSense AI
-
-**Intelligent Loan Risk Analysis**
-
-A platform combining fraud detection, anomaly detection and risk analysis for loan applications.
-
-`Python` `Flask` `PyTorch` `Scikit-learn`
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### 🎓 ACADIA
-
-**Academic Governance System**
-
-Academic management project featuring CO-PO mapping and smart QR-based attendance.
-
-`Python` `Flask` `FastAPI` `MySQL`
-
-\</td> \<td width="50%" valign="top">
-
-### ✨ HireNovaAI
-
-**AI Placement Preparation Platform**
-
-An AI-powered placement portal featuring resume analysis, mock interviews and learning roadmaps.
-
-`MongoDB` `Express` `React` `Node.js` `Groq`
-
-\</td>
-\</tr>
-\</table>
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **IDMAP** | Satellite-based cyclone intelligence platform for Odisha with ML insights and a RAG-based assistant. | Python · FastAPI · React · XGBoost · RAG |
+| **RiskSense AI** | Loan fraud detection and anomaly analysis using machine learning. | Python · Flask · PyTorch · Scikit-learn |
+| **ACADIA** | Academic governance platform featuring CO-PO mapping and smart QR attendance. | Python · Flask · FastAPI · MySQL |
+| **HireNovaAI** | AI-powered placement preparation with resume analysis, mock interviews, and learning roadmaps. | MongoDB · Express · React · Node.js · Groq |
 
 ---
 
 ## 03 / TECHNOLOGIES
 
-**Languages**
+![Python](https://img.shields.io/badge/Python-176B45?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-176B45?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-176B45?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-176B45?style=flat-square&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-176B45?style=flat-square&logo=mysql&logoColor=white)
 
+![React](https://img.shields.io/badge/React-176B45?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-176B45?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-176B45?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-176B45?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-176B45?style=flat-square&logo=fastapi&logoColor=white)
 
-
-
-\
-
-
-**Development**
-
-
-
-
-\
-
-
-**AI & Machine Learning**
-
-
-\
-
-
-**Tools**
-
-
-\
-
+![PyTorch](https://img.shields.io/badge/PyTorch-176B45?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-176B45?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-176B45?style=flat-square&logo=chainlink&logoColor=white)
+![Git](https://img.shields.io/badge/Git-176B45?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-176B45?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-176B45?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 04 / GITHUB ACTIVITY
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahek-Agarwal-27&show_icons=true&hide_border=true&bg_color=EDF6EF&title_color=17633D&text_color=527B60&icon_color=17633D)
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Mahek-Agarwal-27&show_icons=true&hide_border=true&bg_color=edf6ef&title_color=17633d&icon_color=278653&text_color=527b60](https://github-readme-stats.vercel.app/api?username=Mahek-Agarwal-27\&show_icons=true\&hide_border=true\&bg_color=edf6ef\&title_color=17633d\&icon_color=278653\&text_color=527b60)" width="100%" />
-
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Mahek-Agarwal-27&hide_border=true&background=edf6ef&ring=278653&fire=278653&currStreakLabel=17633d&sideLabels=527b60&dates=527b60](https://github-readme-streak-stats.herokuapp.com/?user=Mahek-Agarwal-27\&hide_border=true\&background=edf6ef\&ring=278653\&fire=278653\&currStreakLabel=17633d\&sideLabels=527b60\&dates=527b60)" width="100%" />
-
-\</div>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Mahek-Agarwal-27&hide_border=true&background=EDF6EF&ring=17633D&fire=17633D&currStreakLabel=17633D&sideLabels=527B60&dates=527B60)
 
 ---
 
 ## 05 / BEYOND THE CODE
 
-- 🎨 Exploring creative interfaces and design.
-- 🧠 Learning about Generative AI and intelligent agents.
-- 🚀 Turning ideas into practical applications.
-- 📚 Continuously learning and improving.
+- 🎨 Exploring creative interfaces and user-focused design.
+- 🤖 Learning about Generative AI and intelligent agents.
+- 💡 Turning ideas into practical applications.
+- 📚 Continuously learning and exploring new technologies.
 
 ---
 
 ## 06 / LET'S CONNECT
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-Mahek--Agarwal--27-176B45?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahek-Agarwal-27)
 
+---
 
-
-\<br/>
-
-*Building today. Learning always. Creating what's next.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=edf6ef&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=edf6ef\&height=65\&section=footer)" width="100%" />
-
-\</div>
-
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=edf6ef&height=120&section=footer&text=BUILDING%20TODAY.%20LEARNING%20ALWAYS.&fontSize=17&fontColor=17633d&fontAlignY=40&desc=Creating%20what%27s%20next.%20%E2%9C%A8&descSize=13&descAlignY=68&descColor=527b60" width="100%" />
+</p>
