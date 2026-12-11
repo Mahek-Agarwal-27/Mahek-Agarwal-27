@@ -24,7 +24,6 @@ Exploring technology, building practical solutions, and creating meaningful digi
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| **IDMAP** | Satellite-based cyclone intelligence platform for Odisha with ML insights and a RAG-based assistant. | Python · FastAPI · React · XGBoost · RAG |
 | **RiskSense AI** | Loan fraud detection and anomaly analysis using machine learning. | Python · Flask · PyTorch · Scikit-learn |
 | **ACADIA** | Academic governance platform featuring CO-PO mapping and smart QR attendance. | Python · Flask · FastAPI · MySQL |
 | **HireNovaAI** | AI-powered placement preparation with resume analysis, mock interviews, and learning roadmaps. | MongoDB · Express · React · Node.js · Groq |
